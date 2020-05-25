@@ -1,7 +1,7 @@
 ```shell
 $ cat ~/.bash_aliases 
 alias h="history"
-alias sshhtb=sudo openvpn ****.ovpn
+alias sshhtb=sudo openvpn ~/htb/****.ovpn
 ```
 ```shell
 alias stamp='echo $(date +%s)'
